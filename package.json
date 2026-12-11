@@ -71,5 +71,24 @@
    
   "typescript": "^7.0.2"
  
-  }
+  },
+ 
+  "repository": {
+ 
+   
+  "type": "git",
+ 
+   
+  "url": "git+https://github.com/maihosam13/Assignment-14-ts-maihosam-c48-node.js.git"
+ 
+  },
+ 
+  "bugs": {
+ 
+   
+  "url": "https://github.com/maihosam13/Assignment-14-ts-maihosam-c48-node.js/issues"
+ 
+  },
+ 
+  "homepage": "https://github.com/maihosam13/Assignment-14-ts-maihosam-c48-node.js#readme"
 }
